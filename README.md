@@ -2,18 +2,19 @@
 
 Desenvolvedor de software com experiência em sistemas corporativos na área de tecnologia em saúde, trabalhando com aplicações desktop, migração de banco de dados e integração de sistemas via API.
 
-**Tecnologias:** C# · .NET · Python · SQL · PHP · Bash · Git · TypeScript
+**Tecnologias:** C# · .NET · Python · SQL · PHP · Bash · Git · TypeScript · JavaScript · PostgreSQL · TypeScript · JavaScript · PostgreSQL
 
 **Foco atual:** arquitetura de software, desenvolvimento full stack e segurança de aplicações.
 
 ## Experiência
 
-Auxiliar de Desenvolvimento de Sistemas Junior — **VittalTec** · 2026 - 2027
+**Auxiliar de Desenvolvimento de Sistemas Júnior** — **VittalTec** · 2026 — 2027
 - Migração completa do banco de dados do sistema de chamados para PostgreSQL.
 - Desenvolvimento de aplicativo de acesso remoto e gerenciamento de máquinas da empresa. 
-- Documentação completa de todos os sistemas internos que fui responsável.
-- Modernização de código fonte para expansão com alterações de outros desenvolvedores futuros.
-- Validação de integrações, de landing pages e sistemas parceiros.
+- Documentação completa de todos os sistemas internos pelos quais fui responsável.
+- Refatoração do código-fonte para facilitar a manutenção e a evolução por outros desenvolvedores.
+- Testes e validação de integrações, landing pages e sistemas parceiros.
+- Execução de varreduras de vulnerabilidade para reforçar a proteção de dados.
 
 ## Formação
 
@@ -28,3 +29,36 @@ Auxiliar de Desenvolvimento de Sistemas Junior — **VittalTec** · 2026 - 2027
 ## Atualmente
 
 Estou desenvolvendo projetos próprios (veja os repositórios fixados) e busco oportunidades em desenvolvimento de software: remoto, híbrido ou presencial.
+
+<details>
+<summary>🇺🇸 English version</summary>
+
+## About me
+
+Software developer with experience in corporate systems in the healthcare technology sector, working with desktop applications, database migration, and API-based system integration.
+
+**Tech stack:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git
+
+**Current focus:** software architecture, full stack development, and application security.
+
+## Experience
+
+**Junior Systems Development Assistant** — VittalTec · 2026 – 2027
+- Migrated the ticketing system's entire database to PostgreSQL.
+- Built a remote access and management application for the company's machines.
+- Wrote complete documentation for all internal systems under my responsibility.
+- Refactored source code to make it easier for other developers to maintain and extend.
+- Tested and validated integrations, landing pages, and partner systems.
+- Ran vulnerability scans to strengthen data protection.
+
+## Education & languages
+
+- Software Engineering — admitted, starting 2027
+- High school diploma
+- Portuguese (native) · English (fluent)
+
+## Currently
+
+Building personal projects (see pinned repositories) and looking for software development opportunities: remote, hybrid, or on-site.
+
+</details>
