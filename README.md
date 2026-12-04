@@ -1,79 +1,64 @@
 ## Sobre mim
 
-Eu sou um desenvolvedor de software com experiência profissional em desenvolvimento de software corporativo, aplicações de desktop, migrações de banco de dados e integração de sistemas.
+Desenvolvedor de software com experiência em sistemas corporativos na área de tecnologia em saúde, trabalhando com aplicações desktop, migração de banco de dados e integração de sistemas via API.
 
-Meus interesses principais incluem:
+**Tecnologias:** C# · .NET · Python · SQL · PHP · Bash · Git · TypeScript · JavaScript · PostgreSQL · TypeScript · JavaScript · PostgreSQL
 
-- Engenharia e Arquitetura de Software
+**Foco atual:** arquitetura de software, desenvolvimento full stack e segurança de aplicações.
 
-- Desenvolvimento Full Stack
+## Experiência
 
-- Gerenciamento de Bancos de Dados
+**Auxiliar de Desenvolvimento de Sistemas Júnior** — **VittalTec** · 2026 — 2027
+- Migração completa do banco de dados do sistema de chamados para PostgreSQL.
+- Desenvolvimento de aplicativo de acesso remoto e gerenciamento de máquinas da empresa. 
+- Documentação completa de todos os sistemas internos pelos quais fui responsável.
+- Refatoração do código-fonte para facilitar a manutenção e a evolução por outros desenvolvedores.
+- Testes e validação de integrações, landing pages e sistemas parceiros.
+- Execução de varreduras de vulnerabilidade para reforçar a proteção de dados.
 
-- Segurança de Aplicação
+## Formação
 
-- Sistemas de Comunicação Remota
+- Engenharia de Software — aprovado, início em 2027
+- Ensino Médio completo
 
-- Deploy de Software e Automação
+## Idiomas
 
-## Histórico Profissional
+- Português — nativo
+- Inglês — fluente
 
-Eu trabalhei na indústria de tecnologia de saúde, contribuindo para o desenvolvimento e manutenção de sistemas internos, integrações de API, modernização de infraestrutura e documentação técnica.
+## Atualmente
 
-# Educação
+Estou desenvolvendo projetos próprios (veja os repositórios fixados) e busco oportunidades em desenvolvimento de software: remoto, híbrido ou presencial.
 
-- Graduado de Ensino Médio
+<details>
+<summary>🇺🇸 English version</summary>
 
-- Vaga em curso de graduação em Engenharia de Software garantida para 2027
+## About me
 
-## Línguas
+Software developer with experience in corporate systems in the healthcare technology sector, working with desktop applications, database migration, and API-based system integration.
 
-- Português — Nativo
+**Tech stack:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git
 
-- Inglês - Fluente
+**Current focus:** software architecture, full stack development, and application security.
 
-## Objetivos Atuais
-Atualmente ando desenvolvendo projetos de software independentes, melhorando minhas habilidade técnicas, e procurando por novas oportunidades profissionais em desenvolvimento de software.
+## Experience
 
-Aberto para oportunidades remotas, híbridas e presenciais.
+**Junior Systems Development Assistant** — VittalTec · 2026 – 2027
+- Migrated the ticketing system's entire database to PostgreSQL.
+- Built a remote access and management application for the company's machines.
+- Wrote complete documentation for all internal systems under my responsibility.
+- Refactored source code to make it easier for other developers to maintain and extend.
+- Tested and validated integrations, landing pages, and partner systems.
+- Ran vulnerability scans to strengthen data protection.
 
-___
+## Education & languages
 
-## About Me
+- Software Engineering — admitted, starting 2027
+- High school diploma
+- Portuguese (native) · English (fluent)
 
-I'm a software developer with professional experience in corporate software development, desktop applications, database migration, and system integration.
+## Currently
 
-My main interests include:
+Building personal projects (see pinned repositories) and looking for software development opportunities: remote, hybrid, or on-site.
 
-- Software Engineering and Architecture
-
-- Full Stack Development
-
-- Database Management
-
-- Application Security
-
-- Remote Communication Systems
-
-- Software Deployment and Automation
-
-## Professional Background
-
-I have worked in the healthcare technology industry, contributing to the development and maintenance of internal systems, API integrations, infrastructure modernization, and technical documentation.
-
-## Education
-
-- High School Graduate
-
-- Software Engineering degree planned for 2027
-
-## Languages
-
-- Portuguese — Native
-
-- English — Fluent
-
-## Current Goals
-I'm currently building independent software projects, improving my technical skills, and looking for new professional opportunities in software development.
-
-Open to remote, hybrid, and on-site opportunities.
+</details>
