@@ -1,79 +1,30 @@
 ## Sobre mim
 
-Eu sou um desenvolvedor de software com experiência profissional em desenvolvimento de software corporativo, aplicações de desktop, migrações de banco de dados e integração de sistemas.
+Desenvolvedor de software com experiência em sistemas corporativos na área de tecnologia em saúde, trabalhando com aplicações desktop, migração de banco de dados e integração de sistemas via API.
 
-Meus interesses principais incluem:
+**Tecnologias:** C# · .NET · Python · SQL · PHP · Bash · Git · TypeScript
 
-- Engenharia e Arquitetura de Software
+**Foco atual:** arquitetura de software, desenvolvimento full stack e segurança de aplicações.
 
-- Desenvolvimento Full Stack
+## Experiência
 
-- Gerenciamento de Bancos de Dados
+Auxiliar de Desenvolvimento de Sistemas Junior — **VittalTec** · 2026 - 2027
+- Migração completa do banco de dados do sistema de chamados para PostgreSQL.
+- Desenvolvimento de aplicativo de acesso remoto e gerenciamento de máquinas da empresa. 
+- Documentação completa de todos os sistemas internos que fui responsável.
+- Modernização de código fonte para expansão com alterações de outros desenvolvedores futuros.
+- Validação de integrações, de landing pages e sistemas parceiros.
 
-- Segurança de Aplicação
+## Formação
 
-- Sistemas de Comunicação Remota
+- Engenharia de Software — aprovado, início em 2027
+- Ensino Médio completo
 
-- Deploy de Software e Automação
+## Idiomas
 
-## Histórico Profissional
+- Português — nativo
+- Inglês — fluente
 
-Eu trabalhei na indústria de tecnologia de saúde, contribuindo para o desenvolvimento e manutenção de sistemas internos, integrações de API, modernização de infraestrutura e documentação técnica.
+## Atualmente
 
-# Educação
-
-- Graduado de Ensino Médio
-
-- Vaga em curso de graduação em Engenharia de Software garantida para 2027
-
-## Línguas
-
-- Português — Nativo
-
-- Inglês - Fluente
-
-## Objetivos Atuais
-Atualmente ando desenvolvendo projetos de software independentes, melhorando minhas habilidade técnicas, e procurando por novas oportunidades profissionais em desenvolvimento de software.
-
-Aberto para oportunidades remotas, híbridas e presenciais.
-
-___
-
-## About Me
-
-I'm a software developer with professional experience in corporate software development, desktop applications, database migration, and system integration.
-
-My main interests include:
-
-- Software Engineering and Architecture
-
-- Full Stack Development
-
-- Database Management
-
-- Application Security
-
-- Remote Communication Systems
-
-- Software Deployment and Automation
-
-## Professional Background
-
-I have worked in the healthcare technology industry, contributing to the development and maintenance of internal systems, API integrations, infrastructure modernization, and technical documentation.
-
-## Education
-
-- High School Graduate
-
-- Software Engineering degree planned for 2027
-
-## Languages
-
-- Portuguese — Native
-
-- English — Fluent
-
-## Current Goals
-I'm currently building independent software projects, improving my technical skills, and looking for new professional opportunities in software development.
-
-Open to remote, hybrid, and on-site opportunities.
+Estou desenvolvendo projetos próprios (veja os repositórios fixados) e busco oportunidades em desenvolvimento de software: remoto, híbrido ou presencial.
