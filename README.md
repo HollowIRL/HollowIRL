@@ -33,7 +33,7 @@ Estou desenvolvendo projetos próprios (veja os repositórios fixados) e busco o
 
 Software developer with experience in corporate systems in the healthcare technology sector, working with desktop applications, database migration, and API-based system integration.
 
-**Tech stack:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git
+**Tech stack:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git · LLM Skill Design
 
 **Current focus:** software architecture, full stack development, and application security.
 
