@@ -2,7 +2,7 @@
 
 Desenvolvedor de software com experiência em sistemas corporativos na área de tecnologia em saúde, trabalhando com aplicações desktop, migração de banco de dados e integração de sistemas via API.
 
-**Tecnologias:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git
+**Tecnologias:** C# · .NET · Python · SQL · PostgreSQL · PHP · TypeScript · JavaScript · Bash · Git · LLM Skill Design
 
 **Foco atual:** arquitetura de software, desenvolvimento full stack e segurança de aplicações.
 
