@@ -59,7 +59,7 @@ Building personal projects (see pinned repositories) and looking for software de
 
 </details>
 
-# Projetos principais atuais / Main personal projects
+# Projetos principais atuais / Current main projects
 <img width="150" height="150" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/39dfecb3-341b-4817-86e7-6afe0e2b3ef5" />
 <br clear="both"/>
 
