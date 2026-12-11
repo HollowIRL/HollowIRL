@@ -27,7 +27,7 @@ Desenvolvedor de software com experiência em sistemas corporativos na área de 
 Estou desenvolvendo projetos próprios (veja os repositórios fixados) e busco oportunidades em desenvolvimento de software: remoto, híbrido ou presencial.
 
 ## Projetos pessoais principais
-<img width="640" height="640" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/3e7020cb-186d-4833-a7cb-332007eec569" />
+<img width="170" height="170" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/3e7020cb-186d-4833-a7cb-332007eec569" />
 FrontAnchor
 
 <details>
@@ -62,7 +62,7 @@ Software developer with experience in corporate systems in the healthcare techno
 Building personal projects (see pinned repositories) and looking for software development opportunities: remote, hybrid, or on-site.
 
 ## Current main projects
-<img width="640" height="640" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/39dfecb3-341b-4817-86e7-6afe0e2b3ef5" />
+<img width="170" height="170" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/39dfecb3-341b-4817-86e7-6afe0e2b3ef5" />
 FrontAnchor
 
 </details>
