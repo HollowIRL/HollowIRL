@@ -1,3 +1,4 @@
+![Header](./header.svg)
 ## Sobre mim
 
 Desenvolvedor de software com experiência em sistemas corporativos na área de tecnologia em saúde, trabalhando com aplicações desktop, migração de banco de dados e integração de sistemas via API.
