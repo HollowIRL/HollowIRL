@@ -183,6 +183,7 @@ Using the `github-stats` CLI (available on the
 run locally, you can dump raw statistics data to a JSON file using the
 `--json-output-file` command-line argument. 
 
+<<<<<<< HEAD
 ``` bash
 # Instructions for Linux. Change the filename at the end of the URL for macOS.
 sudo curl \
@@ -190,6 +191,11 @@ sudo curl \
     --output '/usr/local/bin/github-stats' \
     'https://github.com/jstrieb/github-stats/releases/latest/download/github-stats_x86_64-linux'
 sudo chmod +x /usr/local/bin/github-stats
+=======
+# Projetos principais atuais / Main personal projects
+<img width="150" height="150" alt="AnimatedLogo" src="https://github.com/user-attachments/assets/39dfecb3-341b-4817-86e7-6afe0e2b3ef5" />
+<br clear="both"/>
+>>>>>>> parent of 9cea6a8 (Update project section title in README.md)
 
 github-stats --version
 
