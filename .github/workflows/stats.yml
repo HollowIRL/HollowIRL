@@ -1,0 +1,12 @@
+name: Generate GitHub Stats
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs daily
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: jstrieb/github-stats@master
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
