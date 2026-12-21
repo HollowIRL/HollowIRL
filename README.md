@@ -65,7 +65,3 @@ Building personal projects (see pinned repositories) and looking for software de
 <br clear="both"/>
 
   *    [*FrontAnchor*](https://github.com/HollowIRL/FrontAnchor) 
-
-# Estatísticas GitHub / GitHub Stats
-
-![Languages](./languages.svg)
